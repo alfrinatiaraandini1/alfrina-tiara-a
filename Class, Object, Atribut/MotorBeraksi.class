@@ -1,0 +1,12 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+public class MotorBeraksi {
+   public MotorBeraksi() {
+   }
+
+   public static void main(String[] var0) {
+      Motor var1 = new Motor();
+      var1.merk = "Honda";
+      var1.warna = "Hitam";
+      var1.tampilkanData();
+   }
+}
